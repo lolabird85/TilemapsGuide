@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Chimney
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 2278179520541683666, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 3825927881644976635, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -7008305356862981634, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 3988674500557237516, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 3942071857819196679, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -6903515587023228708, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -6617015693983749758, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -5767200198445458009, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -6437812872804556211, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 2084339613812187854, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 5176835986013381673, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -2861282828539082089, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -78851154443347014, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: 4027555916921814873, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -7666857552620724266, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  - {fileID: -668686495736138239, guid: 9f7c1569a33e944d8a8b28e4fa65f101, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

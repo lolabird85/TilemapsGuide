@@ -3,23 +3,23 @@ using UnityEngine.Tilemaps;
 
 public class ScriptExample : MonoBehaviour
 {
-    public GameObject Circle;
+    [SerializeField] private Tilemap _tilemap;
+    // My circle prefab is named "SpawnedObj"
+    [SerializeField] private GameObject _circle;
     
     void Start()
     {
-        Tilemap tilemap = new Tilemap();
-        tilemap.HasTile(Vector3Int.zero);
-        Debug.Log(tilemap.GetTile(Vector3Int.zero));
+        GetInstantiatedObject(new Vector3Int(0, 2, 0));
         GetInstantiatedObject(Vector3Int.zero);
-    }
-    
-    void Update()
-    {
+        Debug.Log(_tilemap.HasTile(Vector3Int.zero));
+        // Identifies object returned by method (returns SpawnedObj)
+        Debug.Log(GetInstantiatedObject(Vector3Int.zero) + "at" + "(0,0,0)");
+        Debug.Log(GetInstantiatedObject(new Vector3Int(0, 2, 0)) + "at" + "(0,2,0)");
     }
 
-    void GetInstantiatedObject(Vector3Int position)
+    // Creates SpawnedObj at tile at specified position
+    private GameObject GetInstantiatedObject(Vector3Int position)
     {
-        Instantiate(Circle, position, Quaternion.identity);
-        Debug.Log("Hi");
+        return Instantiate(_circle, position, Quaternion.identity);
     }
 }

@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 8584630680156355610}
   - component: {fileID: 5126087837892944763}
   m_Layer: 0
-  m_Name: Circle
-  m_TagString: Untagged
+  m_Name: SpawnedObj
+  m_TagString: Spawn
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

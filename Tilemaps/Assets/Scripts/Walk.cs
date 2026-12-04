@@ -22,9 +22,9 @@ public class Walk : MonoBehaviour
             transform.Translate(Time.deltaTime * _speed * Vector3.right);
         }
 
-        if (Input.GetKey(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
-            _rb.AddForce(Vector2.up, ForceMode2D.Impulse);
+            _rb.AddForce(new Vector2(0, 10), ForceMode2D.Impulse);
         }
     }
 

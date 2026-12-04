@@ -13,8 +13,7 @@ public class ScriptExample : MonoBehaviour
         GetInstantiatedObject(Vector3Int.zero);
         Debug.Log(_tilemap.HasTile(Vector3Int.zero));
         // Identifies object returned by method (returns SpawnedObj)
-        Debug.Log(GetInstantiatedObject(Vector3Int.zero) + "at" + "(0,0,0)");
-        Debug.Log(GetInstantiatedObject(new Vector3Int(0, 2, 0)) + "at" + "(0,2,0)");
+        Debug.Log(GetInstantiatedObject(Vector3Int.zero) + "at" + _circle.transform.position);
     }
 
     // Creates SpawnedObj at tile at specified position
